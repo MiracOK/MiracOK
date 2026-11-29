@@ -1,14 +1,18 @@
+<p align="right">
+  <b>🇬🇧 English</b> | <a href="./README.fr.md">🇫🇷 Français</a>
+</p>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:065f46&height=210§ion=header&text=Mirac%20Demirci&fontSize=52&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%2F%20Mobile%20Developer%20-%20Eid%20Lab%20-%20M1%20IASI&descAlignY=60&descSize=16&descColor=d1d5db" width="100%" alt="Mirac Demirci" />
 </div>
 
 <div align="center">
   <p>
-    Étudiant en <b>Master 1 Informatique Appliquée & Systèmes Intelligents</b> à l'Université Catholique de Lille (FGES),<br/>
-    <b>Alternant Développeur Full-Stack</b> chez <b>Eid Lab</b> et <b>Développeur Freelance</b>.
+    Master's student in <b>Applied Computer Science & Intelligent Systems</b> at Université Catholique de Lille (FGES),<br/>
+    <b>Full-Stack Developer Apprentice</b> at <b>Eid Lab</b>, and <b>Freelance Developer</b>.
   </p>
   <p>
-    <i>Vision produit • Architectures propres & modulaires • Applications Web & Mobile</i>
+    <i>Product mindset • Clean & modular architectures • Web & Mobile applications</i>
   </p>
 </div>
 
@@ -31,7 +35,7 @@
 ---
 
 <div align="center">
-  <h2>⚡ Stack Technique</h2>
+  <h2>⚡ Tech Stack</h2>
 </div>
 
 <div align="center">
@@ -40,12 +44,12 @@
 
   <br/><br/>
 
-  <h4>Back-end & Bases de données</h4>
+  <h4>Back-end & Databases</h4>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,java,py,postgres,mysql,redis,prisma&theme=dark" alt="Back-end" />
 
   <br/><br/>
 
-  <h4>DevOps & Outils</h4>
+  <h4>DevOps & Tools</h4>
   <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux&theme=dark" alt="DevOps" />
 </div>
 
@@ -54,7 +58,7 @@
 ---
 
 <div align="center">
-  <h2>🚀 Projets Clés</h2>
+  <h2>🚀 Featured Projects</h2>
 </div>
 
 <br/>
@@ -64,36 +68,36 @@
     <tr>
       <td width="50%" valign="top">
         <h3>🚗 2B-CAR</h3>
-        <p>Plateforme web pour concessionnaire automobile : gestion complète du catalogue, rôles utilisateurs, upload d'images et filtres avancés.</p>
+        <p>Full-stack web platform for a car dealership: complete vehicle catalog management, user roles, image uploads, and advanced filtering.</p>
         <p><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Tailwind</code></p>
       </td>
       <td width="50%" valign="top">
         <h3>📦 Dabari</h3>
-        <p>Plateforme web et mobile multi-services : API REST dédiée, sécurisation OWASP, emails transactionnels et stockage chiffré mobile.</p>
+        <p>Multi-service web and mobile platform: dedicated REST API, OWASP security hardening, transactional emails, and encrypted mobile storage.</p>
         <p><code>Next.js</code> <code>React Native</code> <code>Express</code> <code>PostgreSQL</code></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>📐 Diagrammes Collaboratifs</h3>
-        <p>Éditeur de diagrammes Mermaid en temps réel (Architecture-as-Code) avec gestion des conflits CRDT et synchronisation GitHub.</p>
+        <h3>📐 Collaborative Diagrams</h3>
+        <p>Real-time Mermaid diagram editor built for Architecture-as-Code, featuring CRDT conflict resolution and GitHub synchronization.</p>
         <p><code>Next.js</code> <code>NestJS</code> <code>WebSockets</code> <code>Yjs</code> <code>Redis</code></p>
       </td>
       <td width="50%" valign="top">
         <h3>🏥 Toubilib</h3>
-        <p>Back-end de prise de rendez-vous médicaux conçu en architecture microservices découplée avec API Gateway et RabbitMQ.</p>
+        <p>Medical appointment booking backend built around a decoupled microservices architecture with an API Gateway and RabbitMQ.</p>
         <p><code>PHP 8</code> <code>RabbitMQ</code> <code>Docker</code> <code>Microservices</code></p>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
         <h3>🧴 CosmeticScan</h3>
-        <p>Application mobile de scan et d'analyse d'ingrédients de produits cosmétiques pour une lecture claire par l'utilisateur.</p>
+        <p>Mobile application for scanning and analyzing cosmetic products to make ingredient lists clear and readable for users.</p>
         <p><code>React Native</code> <code>Expo</code> <code>NativeWind</code></p>
       </td>
       <td width="50%" valign="top">
-        <h3>🎮 Morpion Multijoueur</h3>
-        <p>Application web interactive (SPA) permettant de jouer en ligne avec synchronisation instantanée des parties.</p>
+        <h3>🎮 Multiplayer Tic-Tac-Toe</h3>
+        <p>Interactive single-page web application for playing online with real-time game state synchronization.</p>
         <p><code>Vue.js</code> <code>WebSockets</code> <code>REST API</code></p>
       </td>
     </tr>
@@ -105,7 +109,7 @@
 ---
 
 <div align="center">
-  <h2>📊 Activité GitHub</h2>
+  <h2>📊 GitHub Activity</h2>
 </div>
 
 <br/>
@@ -126,9 +130,9 @@
 ---
 
 <div align="center">
-  <h2>✉️ Me contacter</h2>
+  <h2>✉️ Get in Touch</h2>
   <p>
-    Disponible pour échanger autour de projets web/mobile, d'architecture logicielle ou d'une mission freelance.
+    Open to discussions around web & mobile development, software architecture, hackathons, or freelance projects.
   </p>
   <br/>
   <a href="mailto:tsmirac.68@gmail.com">
