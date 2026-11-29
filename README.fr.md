@@ -1,3 +1,6 @@
+<p align="right">
+  <a href="./README.md">🇬🇧 English</a> | <b>🇫🇷 Français</b>
+</p>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:065f46&height=210§ion=header&text=Mirac%20Demirci&fontSize=52&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%2F%20Mobile%20Developer%20-%20Eid%20Lab%20-%20M1%20IASI&descAlignY=60&descSize=16&descColor=d1d5db" width="100%" alt="Mirac Demirci" />
 </div>
